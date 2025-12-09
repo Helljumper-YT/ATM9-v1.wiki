@@ -1,0 +1,6 @@
+<img width="1920" height="1057" alt="image" src="https://github.com/user-attachments/assets/a0371ac2-00e1-4d00-a04a-351472d326e9" />
+This world has reached a point where I've effectively "unlocked Creative", in that I have every creative tier item and am able to craft effectively as many as I wish, so I've simplified my farm designs accordingly. As a result of this, and the fact that I spend much of my time fighting, I needed to increase my food production exponentially. Also, I wanted to because I could, so why not? 
+
+Here you see my infinite food farms, in that they pull from Creative Crates from the [Create](https://www.curseforge.com/minecraft/mc-mods/create) mod, and they are pulled by pipes from the [Pipez](https://www.curseforge.com/minecraft/mc-mods/create) mod, into a Create mixer. Then, they are pulled by [AE2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2) Import ME Busses and placed into the storage system for storage and future consumption.
+
+So far, I have Dog Food, Horse Feed, Shepherd's Pie, Roasted Mutton Chops, Chocolate Apples, Dragon's Breath and Chorus Stew, and Steamed Dragon Egg(which is then quadruplicated, yes you read that right, in another farm, see that page for details). All of which, are infinite, and were before however those farms are so large they now crash the world upon loading the chunks.
