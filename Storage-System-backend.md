@@ -1,2 +1,2 @@
 <img width="1920" height="1061" alt="image" src="https://github.com/user-attachments/assets/0c290429-cbd4-4e7f-88f1-464c73acae0f" />
-This is the backend of Side 1 of the storage system. Modded EChests are porting items from various farms directly into the storage system. I again have bulk drives for specific items which I need a lot of, and regular high capacity drives for general storage, to such extend I will never run out of storage.
+This is the backend of Side 1 of the storage system. Modded EChests are porting items from various farms directly into the storage system. I again have bulk drives for specific items which I need a lot of, and regular high capacity drives for general storage, to such an extent I will never run out of storage.
